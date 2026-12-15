@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Strike</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <span>SKY</span>
+          <strong>STRIKE</strong>
+        </div>
+      </div>
+      <button id="soundButton" class="icon-button" aria-label="Дыбыс">♪</button>
+    </header>
+
+    <section class="mission">
+      <div class="hud">
+        <div class="hud-card score-card">
+          <span class="hud-label">Ұпай</span>
+          <strong id="score">0000</strong>
+        </div>
+        <div class="hud-card health-card">
+          <span class="hud-label">Мақсаттар</span>
+          <div id="healthDots" class="health-dots">
+            <i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="gameCanvas" width="960" height="600" aria-label="Ойын алаңы"></canvas>
+
+        <div id="startOverlay" class="overlay">
+          <div class="mission-tag">MISSION 01</div>
+          <h1>Аспанды<br><span>азат ет!</span></h1>
+          <p>Танктерді жойып, тірі қал.</p>
+          <button id="startButton" class="primary-button">
+            <span>Бастау</span>
+            <b>›</b>
+          </button>
+          <div class="controls">
+            <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Қозғалу</span></div>
+            <div><kbd>SPACE</kbd><span>Ату</span></div>
+          </div>
+        </div>
+
+        <div id="endOverlay" class="overlay hidden">
+          <div id="endTag" class="mission-tag">MISSION COMPLETE</div>
+          <h1 id="endTitle">Жеңіс!</h1>
+          <p id="endText">Барлық танктер жойылды</p>
+          <div class="final-score"><span>Ұпай</span><strong id="finalScore">0000</strong></div>
+          <button id="restartButton" class="primary-button">
+            <span>Қайта ойнау</span>
+            <b>↻</b>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span><i class="status-dot"></i> ЖҮЙЕ ҚОЛДАНЫСТА</span>
+      <span id="missionStatus">ДАЙЫНДАЛУ</span>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
